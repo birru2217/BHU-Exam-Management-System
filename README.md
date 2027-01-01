@@ -1,4 +1,4 @@
-# 🎓 BHU Examination Management System
+# 🎓 Bule Hora University Examination Management Systems
 
 > A robust, secure, and dynamic Desktop Application designed to automate the examination process for **Bule Hora University (BHU)**. Built with **Java (Swing)** and **MySQL**.
 
